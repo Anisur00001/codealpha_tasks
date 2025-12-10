@@ -1,0 +1,77 @@
+[
+  {
+    "id": 1,
+    "question": "What are your business hours?",
+    "answer": "We are open Monday through Friday, 9:00 AM to 5:00 PM EST. We are closed on weekends and major holidays."
+  },
+  {
+    "id": 2,
+    "question": "How do I reset my password?",
+    "answer": "To reset your password, click the 'Forgot Password' link on the login page. Enter your email address and we'll send you instructions to create a new password."
+  },
+  {
+    "id": 3,
+    "question": "What payment methods do you accept?",
+    "answer": "We accept all major credit cards (Visa, MasterCard, American Express, Discover), debit cards, PayPal, and Apple Pay."
+  },
+  {
+    "id": 4,
+    "question": "How can I contact customer support?",
+    "answer": "You can reach our customer support team by email at support@example.com, by phone at 1-800-123-4567, or through our live chat feature on the website."
+  },
+  {
+    "id": 5,
+    "question": "What is your return policy?",
+    "answer": "We offer a 30-day return policy for most items. Products must be in original condition with tags attached. Refunds are processed within 5-7 business days after we receive the returned item."
+  },
+  {
+    "id": 6,
+    "question": "Do you offer international shipping?",
+    "answer": "Yes, we ship to over 50 countries worldwide. International shipping costs and delivery times vary by location. You can see the exact cost at checkout."
+  },
+  {
+    "id": 7,
+    "question": "How long does shipping take?",
+    "answer": "Standard shipping takes 5-7 business days within the US. Express shipping is available for 2-3 day delivery. International shipping typically takes 10-15 business days."
+  },
+  {
+    "id": 8,
+    "question": "Can I track my order?",
+    "answer": "Yes, once your order ships, you'll receive a tracking number via email. You can use this number to track your package on our website or the carrier's website."
+  },
+  {
+    "id": 9,
+    "question": "Do you have a mobile app?",
+    "answer": "Yes, our mobile app is available for both iOS and Android devices. You can download it from the App Store or Google Play Store. Search for 'Example Company App'."
+  },
+  {
+    "id": 10,
+    "question": "How do I create an account?",
+    "answer": "Click the 'Sign Up' button in the top right corner of our website. Fill out the registration form with your name, email, and password. You'll receive a confirmation email to verify your account."
+  },
+  {
+    "id": 11,
+    "question": "Can I change my shipping address after placing an order?",
+    "answer": "If your order hasn't shipped yet, you can change the shipping address by contacting customer support immediately. Once shipped, the address cannot be changed."
+  },
+  {
+    "id": 12,
+    "question": "Do you offer gift wrapping?",
+    "answer": "Yes, we offer gift wrapping for $5 per item. You can select this option at checkout and include a personalized gift message."
+  },
+  {
+    "id": 13,
+    "question": "What is your price match policy?",
+    "answer": "We offer price matching for identical items from authorized retailers. Contact customer support with proof of the lower price within 7 days of purchase."
+  },
+  {
+    "id": 14,
+    "question": "How do I cancel my order?",
+    "answer": "You can cancel your order within 1 hour of placing it by logging into your account and going to 'Order History'. After 1 hour, please contact customer support for assistance."
+  },
+  {
+    "id": 15,
+    "question": "Do you offer student discounts?",
+    "answer": "Yes, we offer a 10% student discount. Verify your student status through our partner verification service to receive your discount code."
+  }
+]

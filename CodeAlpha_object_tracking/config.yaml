@@ -1,0 +1,41 @@
+# Real-Time Object Detection and Tracking Configuration
+# ======================================================
+
+# Video Source Configuration
+# ---------------------------
+# Specify the video input source:
+#   - For webcam: use device ID (e.g., 0 for default webcam)
+#   - For video file: use file path (e.g., "video.mp4")
+video_source: 0
+
+# Detection Model Configuration
+# ------------------------------
+# Choose the object detection model:
+#   - "yolo": Fast, lightweight (recommended for real-time)
+#   - "faster_rcnn": More accurate but slower
+model_type: "yolo"
+
+# Tracking Algorithm Configuration
+# ---------------------------------
+# Choose the tracking algorithm:
+#   - "sort": Fast, motion-based tracking
+#   - "deep_sort": More robust with appearance features
+tracker_type: "sort"
+
+# Detection Confidence Threshold
+# -------------------------------
+# Minimum confidence score for detections (0.0 to 1.0)
+# Lower values detect more objects but may include false positives
+# Higher values are more selective but may miss objects
+confidence_threshold: 0.5
+
+# Display Configuration
+# ----------------------
+# Name of the display window
+display_window_name: "Object Tracking"
+
+# Optional: Custom Model Path
+# ----------------------------
+# Specify a custom path to model weights (optional)
+# If not specified, default pre-trained models will be used
+# model_path: "path/to/custom/model.pt"

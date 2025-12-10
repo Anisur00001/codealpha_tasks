@@ -1,0 +1,19 @@
+# Language Translation Tool Dependencies
+
+# Translation API
+# Note: googletrans 4.0.0-rc1 has compatibility issues with Python 3.13
+# Using deep-translator as an alternative
+deep-translator==1.11.4
+
+# Clipboard operations
+pyperclip==1.8.2
+
+# Text-to-speech
+pyttsx3==2.90
+
+# Testing frameworks
+pytest==7.4.3
+hypothesis==6.92.1
+
+# Additional utilities
+python-dotenv==1.0.0
